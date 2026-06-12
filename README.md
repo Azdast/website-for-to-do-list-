@@ -2,8 +2,8 @@
 
 A clean, modern, and fully functional Todo application built with HTML, CSS, and vanilla JavaScript. Tasks are saved in your browser's `localStorage`, so they persist across page reloads.
 
+
 ![Todo App Screenshot](scr.png)  
-*(Replace `screenshot.png` with your own image – see the **Adding an Image** section below)*
 
 ## 🚀 Features
 
